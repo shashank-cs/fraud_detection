@@ -1,0 +1,13 @@
+# Fraud Detection System Requirements
+pandas>=1.5.0
+numpy>=1.21.0
+scikit-learn>=1.1.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+joblib>=1.1.0
+
+# Optional dependencies for enhanced functionality
+xgboost>=1.6.0
+lightgbm>=3.3.0
+plotly>=5.10.0
+streamlit>=1.12.0  # For web interface
